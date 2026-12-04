@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** |divyadharshini | **Reg. No.:** |26004428 |
+| **Name:** |divyadharshini V| **Reg. No.:** |26004428 |
 |---|---|---|---|
 | **Date:** |04.12.2026| **Batch / Section:** | |
 
